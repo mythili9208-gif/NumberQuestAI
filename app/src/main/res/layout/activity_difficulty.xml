@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F5F1E8"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🪄 Select Difficulty"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#243B53"
+        android:gravity="center"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✨ Choose your challenge level ✨"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#8A5A12"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="38dp"/>
+
+    <!-- EASY -->
+    <Button
+        android:id="@+id/btnEasy"
+        android:layout_width="270dp"
+        android:layout_height="58dp"
+        android:text="🟢  EASY"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_easy"
+        android:backgroundTint="@null"
+        android:elevation="4dp"/>
+
+    <!-- MEDIUM -->
+    <Button
+        android:id="@+id/btnMedium"
+        android:layout_width="270dp"
+        android:layout_height="58dp"
+        android:text="🟡  MEDIUM"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_medium"
+        android:backgroundTint="@null"
+        android:elevation="4dp"
+        android:layout_marginTop="14dp"/>
+
+    <!-- HARD -->
+    <Button
+        android:id="@+id/btnHard"
+        android:layout_width="270dp"
+        android:layout_height="58dp"
+        android:text="🔴  HARD"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_hard"
+        android:backgroundTint="@null"
+        android:elevation="4dp"
+        android:layout_marginTop="14dp"/>
+
+    <!-- Decorative Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔮  Think • Guess • Conquer  🔮"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#6B4725"
+        android:gravity="center"
+        android:layout_marginTop="28dp"/>
+
+</LinearLayout>

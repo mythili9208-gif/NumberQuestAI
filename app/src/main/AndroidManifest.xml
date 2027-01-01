@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="Number Quest AI"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NumberQuestAI">
+
+        <!-- Home Screen -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <!-- Difficulty Screen -->
+        <activity
+            android:name=".DifficultyActivity"/>
+
+        <!-- Game Screen -->
+        <activity
+            android:name=".GameActivity"/>
+
+        <!-- Result Screen -->
+        <activity
+            android:name=".ResultActivity"/>
+
+        <!-- Statistics Screen -->
+        <activity
+            android:name=".StatsActivity"/>
+
+        <activity
+            android:name=".SettingsActivity" />
+
+        <activity android:name=".AchievementsActivity" />
+
+        <activity android:name=".ProfileActivity" />
+
+        <activity android:name=".LeaderboardActivity" />
+
+        <activity android:name=".DailyChallengeActivity" />
+
+    </application>
+
+</manifest>

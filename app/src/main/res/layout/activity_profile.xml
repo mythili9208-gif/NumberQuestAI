@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#EAF6FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvProfileTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤 My Profile"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#123A63"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:id="@+id/tvPlayerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Player"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#243B53"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnEditName"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:layout_marginBottom="20dp"
+            android:text="✏️ EDIT NAME"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvTotalScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⭐ Total Score: 0"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvHighScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏆 High Score: 0"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvGamesPlayed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎮 Games Played: 0"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvWins"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✅ Wins: 0"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvLosses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="❌ Losses: 0"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvWinRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📈 Win Rate: 0%"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnProfileBack"
+            android:layout_width="250dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:text="← BACK"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</ScrollView>

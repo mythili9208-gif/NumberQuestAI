@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#EAF6FF">
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎉 You Win!"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#123A63"
+            android:gravity="center"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:id="@+id/tvLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎯 Difficulty : Medium"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#246B9C"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏆 Score : 0"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#123A63"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:id="@+id/tvPerformance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎯 Performance"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#246B9C"
+            android:gravity="center"
+            android:padding="10dp"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📊 Total Score : 0"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvHighScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⭐ High Score : 0"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnPlayAgain"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:text="🔄 PLAY AGAIN"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:text="🏠 HOME"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnStatistics"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:text="📊 STATISTICS"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnBackToDaily"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:text="🔥 BACK TO DAILY CHALLENGE"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3D7A70"
+            android:visibility="gone"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F1E8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📅 Daily Challenge"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#243B53"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A New Challenge Every Day!"
+            android:textSize="16sp"
+            android:textColor="#8A5A12"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Today's Task Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎯 TODAY'S TASK"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#243B53"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Guess the secret number between 1 and 100 within 60 seconds!"
+                android:textSize="16sp"
+                android:textColor="#52606D"
+                android:gravity="center"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎮 Difficulty: Medium\n❤️ Chances: 10\n⏰ Time Limit: 60 Seconds"
+                android:textSize="15sp"
+                android:textColor="#52606D"
+                android:gravity="center"
+                android:lineSpacingExtra="8dp"
+                android:layout_marginTop="16dp"/>
+
+        </LinearLayout>
+
+        <!-- Streak Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#DDEFE8"
+            android:padding="18dp"
+            android:layout_marginTop="18dp"
+            android:elevation="3dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔥 YOUR STREAK"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#245C4B"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tvCurrentStreak"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Current Streak: 0 Days"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#245C4B"
+                android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvBestStreak"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Best Streak: 0 Days"
+                android:textSize="16sp"
+                android:textColor="#245C4B"
+                android:gravity="center"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Reward Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFF0CC"
+            android:padding="18dp"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🏆 DAILY REWARD"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#8A5A12"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="+20 BONUS POINTS"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#8A5A12"
+                android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Win today's challenge to earn your reward!"
+                android:textSize="14sp"
+                android:textColor="#6B4725"
+                android:gravity="center"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Today's Status -->
+        <TextView
+            android:id="@+id/tvDailyStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📌 Status: Not Completed"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#7A3E3E"
+            android:gravity="center"
+            android:padding="16dp"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Start Challenge -->
+        <Button
+            android:id="@+id/btnStartChallenge"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="▶ START CHALLENGE"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3D7A70"
+            android:elevation="4dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Back -->
+        <Button
+            android:id="@+id/btnDailyBack"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="⬅ BACK"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#52606D"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
