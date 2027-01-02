@@ -106,9 +106,40 @@ NumberQuestAI/
 6. Connect an Android device or start an emulator.
 7. Click the Run button.
 
-## 📸 Screenshots
+## 📸 Application Screenshots
 
-Screenshots of the application will be added here.
+### Home Screen
+![Home Screen](screenshots/01_home_screen.png)
+
+### Difficulty Selection
+![Difficulty Screen](screenshots/02_difficulty_screen.png)
+
+### Gameplay
+![Game Screen](screenshots/03_game_screen.png)
+
+### AI Hints
+![AI Hints](screenshots/04_ai_hints.png)
+
+### Game Result
+![Result Screen](screenshots/05_result_screen.png)
+
+### Player Profile
+![Player Profile](screenshots/06_player_profile.png)
+
+### Statistics
+![Statistics](screenshots/07_statistics.png)
+
+### Achievements
+![Achievements](screenshots/08_achievements.png)
+
+### Leaderboard
+![Leaderboard](screenshots/09_leaderboard.png)
+
+### Daily Challenge
+![Daily Challenge](screenshots/10_daily_challenge.png)
+
+### Settings
+![Settings](screenshots/11_settings.png)
 
 ## 🔮 Future Enhancements
 
